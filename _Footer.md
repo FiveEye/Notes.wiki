@@ -1,0 +1,1 @@
+He who wants to do good knocks at the gate; he who loves finds the gate open.
