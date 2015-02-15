@@ -1,4 +1,4 @@
-Welcome to the Notes wiki!
+Welcome to my wiki page! These are my reading notes~
 
 [Probailistic Graphical Models](https://github.com/FiveEye/Notes/blob/master/ML/PGM.md)
 
