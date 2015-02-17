@@ -1,1 +1,1 @@
-Welcome to my wiki page! These are my reading notes~
+Welcome to my wiki page!
